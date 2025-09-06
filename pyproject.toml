@@ -1,0 +1,20 @@
+[project]
+name = "xmas-challenge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alexander Worona", email = "alexander.worona@gmail.com" }
+]
+requires-python = ">=3.13.1"
+dependencies = [
+    "jupyterlab>=4.3.4",
+    "numpy>=2.2.1",
+    "pandas>=2.2.3",
+    "scikit-learn>=1.6.0",
+    "xgboost>=2.1.3",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
